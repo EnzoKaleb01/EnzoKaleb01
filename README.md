@@ -71,8 +71,7 @@ const enzo = {
 ## Estatísticas
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=EnzoKaleb01&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B85FF&icon_color=8B85FF&text_color=C9D1D9&locale=pt-br" alt="Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EnzoKaleb01&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B85FF&text_color=C9D1D9&locale=pt-br" alt="Linguagens" />
+  <img src="https://streak-stats.demolab.com?user=EnzoKaleb01&theme=dark&hide_border=true&background=0D1117&ring=6C63FF&fire=8B85FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=8B85FF&sideLabels=C9D1D9&dates=8B949E&locale=pt_BR" alt="Sequência de contribuições" />
 </div>
 
 <div align="center">
