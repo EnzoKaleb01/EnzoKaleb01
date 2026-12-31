@@ -76,8 +76,8 @@ const enzo = {
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EnzoKaleb01/EnzoKaleb01/output/github-contribution-grid-snake-dark.svg" />
-    <img width="100%" src="https://raw.githubusercontent.com/EnzoKaleb01/EnzoKaleb01/output/github-contribution-grid-snake.svg" alt="Cobrinha comendo as contribuições" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EnzoKaleb01/EnzoKaleb01/gh-pages/github-contribution-grid-snake-dark.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/EnzoKaleb01/EnzoKaleb01/gh-pages/github-contribution-grid-snake.svg" alt="Cobrinha comendo as contribuições" />
   </picture>
 </div>
 
