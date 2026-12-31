@@ -1,6 +1,6 @@
 <!-- ===================== BANNER ===================== -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0D1117,55:1E1B4B,100:6C63FF&text=Enzo%20Kaleb&fontColor=FFFFFF&fontSize=56&fontAlignY=36&animation=fadeIn&desc=Desenvolvedor%20Front-End%20%E2%80%A2%20Fortaleza%2C%20CE&descAlignY=58&descSize=18" alt="Enzo Kaleb" />
+  <img width="100%" src="./assets/banner.svg" alt="Enzo Kaleb — Desenvolvedor Front-End" />
 </div>
 
 <div align="center">
@@ -72,6 +72,13 @@ const enzo = {
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=EnzoKaleb01&theme=dark&hide_border=true&background=0D1117&ring=6C63FF&fire=8B85FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=8B85FF&sideLabels=C9D1D9&dates=8B949E&locale=pt_BR" alt="Sequência de contribuições" />
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EnzoKaleb01/EnzoKaleb01/output/github-contribution-grid-snake-dark.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/EnzoKaleb01/EnzoKaleb01/output/github-contribution-grid-snake.svg" alt="Cobrinha comendo as contribuições" />
+  </picture>
 </div>
 
 <div align="center">
